@@ -1,0 +1,26 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+.container {
+    background: white;
+    padding: 25px;
+    width: 400px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 15px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+#loading {
+    color: gray;
+    margin-top: 10px;
+}
